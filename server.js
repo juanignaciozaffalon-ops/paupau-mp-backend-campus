@@ -943,11 +943,11 @@ function uuid() {
 
 // mails de profes conocidos (fallback)
 const PROF_EMAILS = {
-  Lourdes: "paupaulanguages2@gmail.com",
+  Lourdes: "lourdes@paupaulanguages.com",
   Santiago: "santiago@paupaulanguages.com",
-  Milena: "paupaulanguages13@gmail.com",
+  Milena: "milena@paupaulanguages.com",
   Gissel: "paupaulanguages3@gmail.com",
-  Heliana: "paupaulanguages9@gmail.com",
+  Heliana: "heliana@paupaulanguages.com",
 };
 
 // ----------- PÚBLICO /horarios ----------
